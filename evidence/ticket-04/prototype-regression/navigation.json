@@ -1,0 +1,24 @@
+{
+  "result": "PASS",
+  "visited": [
+    "#/",
+    "#/quem-somos",
+    "#/projetos",
+    "#/faca-parte",
+    "#/transparencia",
+    "#/contato",
+    "#/faca-parte/empresas",
+    "#/faca-parte/voluntariado",
+    "#/faca-parte/doacao",
+    "#/projetos/centro-dia",
+    "#/contato?assunto=centro-dia",
+    "#/faca-parte/clube",
+    "#/contato?assunto=empresas",
+    "#/contato?assunto=voluntariado",
+    "#/contato?assunto=clube",
+    "#/contato?assunto=doacao"
+  ],
+  "errors": [],
+  "failed": [],
+  "external": []
+}

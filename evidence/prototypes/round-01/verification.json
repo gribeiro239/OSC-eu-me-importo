@@ -1,0 +1,163 @@
+{
+  "result": "PASS",
+  "date": "2026-11-11T15:56:37.168Z",
+  "browser": "157.0.4341.42",
+  "theme": "incumbent light palette",
+  "dataset": "existing nonprofit content, AI illustrative image",
+  "results": [
+    {
+      "variant": "A",
+      "width": 320,
+      "geometry": {
+        "width": 320,
+        "document": 320,
+        "broken": 0
+      }
+    },
+    {
+      "variant": "A",
+      "width": 390,
+      "geometry": {
+        "width": 390,
+        "document": 390,
+        "broken": 0
+      }
+    },
+    {
+      "variant": "A",
+      "width": 768,
+      "geometry": {
+        "width": 768,
+        "document": 768,
+        "broken": 0
+      }
+    },
+    {
+      "variant": "A",
+      "width": 1000,
+      "geometry": {
+        "width": 1000,
+        "document": 1000,
+        "broken": 0
+      }
+    },
+    {
+      "variant": "A",
+      "width": 1440,
+      "geometry": {
+        "width": 1440,
+        "document": 1440,
+        "broken": 0
+      }
+    },
+    {
+      "variant": "B",
+      "width": 320,
+      "geometry": {
+        "width": 320,
+        "document": 320,
+        "broken": 0
+      }
+    },
+    {
+      "variant": "B",
+      "width": 390,
+      "geometry": {
+        "width": 390,
+        "document": 390,
+        "broken": 0
+      }
+    },
+    {
+      "variant": "B",
+      "width": 768,
+      "geometry": {
+        "width": 768,
+        "document": 768,
+        "broken": 0
+      }
+    },
+    {
+      "variant": "B",
+      "width": 1000,
+      "geometry": {
+        "width": 1000,
+        "document": 1000,
+        "broken": 0
+      }
+    },
+    {
+      "variant": "B",
+      "width": 1440,
+      "geometry": {
+        "width": 1440,
+        "document": 1440,
+        "broken": 0
+      }
+    },
+    {
+      "variant": "C",
+      "width": 320,
+      "geometry": {
+        "width": 320,
+        "document": 320,
+        "broken": 0
+      }
+    },
+    {
+      "variant": "C",
+      "width": 390,
+      "geometry": {
+        "width": 390,
+        "document": 390,
+        "broken": 0
+      }
+    },
+    {
+      "variant": "C",
+      "width": 768,
+      "geometry": {
+        "width": 768,
+        "document": 768,
+        "broken": 0
+      }
+    },
+    {
+      "variant": "C",
+      "width": 1000,
+      "geometry": {
+        "width": 1000,
+        "document": 1000,
+        "broken": 0
+      }
+    },
+    {
+      "variant": "C",
+      "width": 1440,
+      "geometry": {
+        "width": 1440,
+        "document": 1440,
+        "broken": 0
+      }
+    }
+  ],
+  "interactions": [
+    "switcher click",
+    "arrow keyboard",
+    "wrap around",
+    "reload",
+    "mobile menu",
+    "anchor offset",
+    "video dialog and Escape",
+    "demonstration contact, no submission",
+    "input arrows preserved"
+  ],
+  "errors": [],
+  "failures": [],
+  "sources": {
+    "src/prototype.js": "ebfacdcb784e541e8581593fb374b7d1fa5616b1dab89ec79e0d27889fb5f46d",
+    "src/prototype.css": "a5e0bfd2835da3308a280f1440792dd8fa5373e9ccd46fbb5b3dabc35077a5b3",
+    "src/prototype-care.png": "a6df8cf4628d136ebaf164af923a0d39a6da5e81722d50726531d0793ba9bb4f",
+    "scripts/serve.mjs": "8fccf74cf1b9838dc591b1a156f9716c8d28b6c8abb1fa8c75a2de1c7401f858"
+  }
+}

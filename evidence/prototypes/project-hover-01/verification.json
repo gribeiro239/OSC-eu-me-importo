@@ -1,0 +1,42 @@
+{
+  "result": "PASS",
+  "results": [
+    {
+      "item": 0,
+      "hoverHeight": 210
+    },
+    {
+      "item": 1,
+      "hoverHeight": 210
+    },
+    {
+      "item": 2,
+      "hoverHeight": 210
+    },
+    {
+      "item": 3,
+      "hoverHeight": 210
+    }
+  ],
+  "widths": [
+    320,
+    390,
+    768,
+    1440,
+    1915
+  ],
+  "checks": [
+    "four hover reveals",
+    "keyboard focus",
+    "Enter disclosure",
+    "touch disclosure",
+    "reduced motion",
+    "A/C unchanged"
+  ],
+  "errors": [],
+  "hashes": {
+    "src/prototype.js": "d65a92acb13815e7125ca32d9b851ec8fc156300c2aa1db65248d15b693120b0",
+    "src/prototype.css": "2debff3a1a4859e882e93f5cdf727aba7c3d8451dba8891dee37cdc2ea90b6ee",
+    "src/prototype-actions.png": "ad33bb4c97944af5a4a307ace1261eeafaf192ad948fbf0ffc7c4fb29b1fce3f"
+  }
+}

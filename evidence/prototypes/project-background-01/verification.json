@@ -1,0 +1,50 @@
+{
+  "result": "PASS",
+  "results": [
+    {
+      "item": 0,
+      "backgroundHeight": 300,
+      "textRaised": true,
+      "layoutStable": true
+    },
+    {
+      "item": 1,
+      "backgroundHeight": 300,
+      "textRaised": true,
+      "layoutStable": true
+    },
+    {
+      "item": 2,
+      "backgroundHeight": 300,
+      "textRaised": true,
+      "layoutStable": true
+    },
+    {
+      "item": 3,
+      "backgroundHeight": 300,
+      "textRaised": true,
+      "layoutStable": true
+    }
+  ],
+  "widths": [
+    320,
+    390,
+    768,
+    1440,
+    1915
+  ],
+  "checks": [
+    "four hover reveals",
+    "keyboard focus",
+    "Enter disclosure",
+    "touch disclosure",
+    "reduced motion",
+    "A/C unchanged"
+  ],
+  "errors": [],
+  "hashes": {
+    "src/prototype.js": "d65a92acb13815e7125ca32d9b851ec8fc156300c2aa1db65248d15b693120b0",
+    "src/prototype.css": "2dd56c05112c38e4a5b19be747f6327c3760fdd49bb28836dde588c1101eca42",
+    "src/prototype-actions.png": "ad33bb4c97944af5a4a307ace1261eeafaf192ad948fbf0ffc7c4fb29b1fce3f"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-01",
+  "scope": "Ticket 01",
+  "result": "PASS 6/6",
+  "command": "$env:EVIDENCE_ROUND = 'round-02'; node --test tests/home.test.mjs",
+  "node": "24.22.1",
+  "playwright": "1.62.1",
+  "browser": "156.0.4314.58",
+  "viewports": [
+    "1440x1000 desktop fullPage",
+    "390x844 mobile fullPage",
+    "390x844 mobile menu open fullPage"
+  ],
+  "files": [
+    {
+      "Path": "C:\\Users\\gribe\\OneDrive\\Desktop\\OSC\\index.html",
+      "Hash": "BEED05C8FB4EB53CE1D4266962E044E5D7CBA45ECF1FB88D6CCE1902D1ED84DF"
+    },
+    {
+      "Path": "C:\\Users\\gribe\\OneDrive\\Desktop\\OSC\\src\\app.js",
+      "Hash": "804A63BE697435CA57CDE2FDA4A041EB53C345B06122F6F8E855DA91AA8D3A6B"
+    },
+    {
+      "Path": "C:\\Users\\gribe\\OneDrive\\Desktop\\OSC\\src\\content.js",
+      "Hash": "3522138B4B286DE7B9AD2A75D657249F954616DD3EB9E3AFDB4A7B118952C497"
+    },
+    {
+      "Path": "C:\\Users\\gribe\\OneDrive\\Desktop\\OSC\\src\\styles.css",
+      "Hash": "5BDAB3DDC72CA6DC1421518F87999E26587684390B5DB2E322C421261BBE2027"
+    },
+    {
+      "Path": "C:\\Users\\gribe\\OneDrive\\Desktop\\OSC\\scripts\\serve.mjs",
+      "Hash": "7533927FF837AF69B566763BB28F98E88CE9F45E755E940988D065AE1DDC09E4"
+    },
+    {
+      "Path": "C:\\Users\\gribe\\OneDrive\\Desktop\\OSC\\scripts\\build.mjs",
+      "Hash": "5BCFF17753BB60BD0C37D40E221B521050EFE6B979C5C118C81B6C1FD598CA4D"
+    },
+    {
+      "Path": "C:\\Users\\gribe\\OneDrive\\Desktop\\OSC\\tests\\home.test.mjs",
+      "Hash": "D2FDE7CCD06549670BDCC32740BFDBBD564E3C7F643FB09EF9FC1FF38ADA5CE8"
+    }
+  ]
+}

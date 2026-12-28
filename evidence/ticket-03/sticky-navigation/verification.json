@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-11-01T20:58:23.147Z",
+  "node": "v24.22.1",
+  "browser": "156.0.4314.58",
+  "viewports": [
+    "1440x1000",
+    "390x844"
+  ],
+  "theme": "light",
+  "state": "páginas de participação e formulários vazios com erros visíveis; teclado no e-mail; fontes prontas; movimento reduzido",
+  "hashes": {
+    "index.html": "0bb8a77bbbd76cbab4e09396d82f5d9bacf43b79573a0c2238ca14e61c566db0",
+    "src/app.js": "fb86bba07aa98c3980d2c205874d65d6cd23899aa668be35cdc6265096d6d214",
+    "src/content.js": "522f17f9c755fb4285f40bd88808b94fbe0cae1152fdfcfd5fb3c0028f1644f7",
+    "src/styles.css": "57438a2756c1cbb72c67509db4bf6864ba1b24349fedf466ea602ed7bbd4ba04",
+    "tests/participation.test.mjs": "94368dc8c693f8fcfcf9bd015d8e81030364d1fa51be65f82c7e9a5094cf7fc2"
+  }
+}

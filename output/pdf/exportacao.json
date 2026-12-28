@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-11T18:13:03.535Z",
+  "format": "continuous desktop page, selectable text",
+  "results": [
+    {
+      "variant": "A",
+      "path": "C:\\Users\\gribe\\OneDrive\\Desktop\\OSC\\output\\pdf\\EU-Me-Importo-Versao-A-Presenca.pdf",
+      "width": 1440,
+      "height": 3895
+    },
+    {
+      "variant": "B",
+      "path": "C:\\Users\\gribe\\OneDrive\\Desktop\\OSC\\output\\pdf\\EU-Me-Importo-Versao-B-Encontro.pdf",
+      "width": 1440,
+      "height": 3764
+    },
+    {
+      "variant": "C",
+      "path": "C:\\Users\\gribe\\OneDrive\\Desktop\\OSC\\output\\pdf\\EU-Me-Importo-Versao-C-Vinculos.pdf",
+      "width": 1440,
+      "height": 3630
+    }
+  ],
+  "failures": []
+}

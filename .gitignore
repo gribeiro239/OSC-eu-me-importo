@@ -1,15 +1,1 @@
-node_modules/
-dist/
-
-# Materiais locais e dados de acesso
 /Acessos/
-/Base/
-.env
-.env.*
-!.env.example
-
-# Saídas geradas e arquivos temporários
-/evidence/
-/output/
-/tmp/
-*.log

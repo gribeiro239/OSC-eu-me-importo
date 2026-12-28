@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-11-11T15:54:50.032Z",
+  "node": "v24.22.1",
+  "browser": "157.0.4341.42",
+  "dpr": 1,
+  "theme": "light",
+  "reducedMotion": "reduce",
+  "hashes": {
+    "index.html": "fec4986f1c92795e3353b1955d4d5f1262dc963c0399501208d36eeae3ee90cf",
+    "src/app.js": "f9b907dca0703858d6b8942f67cf6ea47c12f6eb3390ec3892218df5c9020d6a",
+    "src/content.js": "a776903d03425ae2783d710d0eb138dbbc6ca14ac47b1e1a8b0f903017bb17ce",
+    "src/styles.css": "57438a2756c1cbb72c67509db4bf6864ba1b24349fedf466ea602ed7bbd4ba04",
+    "tests/delivery.test.mjs": "34a6cc2c688ae941236d9b585bef75e6825d612edce771d7ff68bbf9d7c9779f"
+  }
+}

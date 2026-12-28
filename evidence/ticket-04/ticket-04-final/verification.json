@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-11-01T20:43:37.445Z",
+  "node": "v24.22.1",
+  "browser": "156.0.4314.58",
+  "dpr": 1,
+  "theme": "light",
+  "reducedMotion": "reduce",
+  "hashes": {
+    "index.html": "beed05c8fb4eb53ce1d4266962e044e5d7cba45ecf1fb88d6cce1902d1ed84df",
+    "src/app.js": "15d8d2a15528f1cdb1488874b719aa38f5d21f6416c21e2c62bd20ead8b53fa5",
+    "src/content.js": "522f17f9c755fb4285f40bd88808b94fbe0cae1152fdfcfd5fb3c0028f1644f7",
+    "src/styles.css": "f8773b7800423b85642c1779e3a9fa7d0ae3e31997018a0b8a1c071470f24eb4",
+    "tests/delivery.test.mjs": "34a6cc2c688ae941236d9b585bef75e6825d612edce771d7ff68bbf9d7c9779f",
+    "tests/home.test.mjs": "b8d967f51a02f2b59ce45ba8c5fb5847bc4fa23460b839449138c4e78f4d816b",
+    "tests/institutional.test.mjs": "ea4491cda64bb34836a342efff6bdd8f1b4760a9ec7157bc686555c0e249b77c",
+    "tests/participation.test.mjs": "7059dacc7d3ac7add2b53f308b29c918bfb797c646df10629399a7ff891b3a9b",
+    "scripts/serve.mjs": "7533927ff837af69b566763bb28f98e88ce9f45e755e940988d065ae1ddc09e4",
+    "scripts/build.mjs": "5bcff17753bb60bd0c37d40e221b521050efe6b979c5c118c81b6c1fd598ca4d"
+  },
+  "suite": {
+    "command": "$env:EVIDENCE_ROUND = 'ticket-04-final'; node --test tests/*.test.mjs",
+    "passed": 16,
+    "failed": 0,
+    "exitCode": 0
+  },
+  "build": {
+    "command": "node scripts/build.mjs",
+    "result": "PASS",
+    "fourPublicFilesEqualToSource": true
+  },
+  "startup": {
+    "command": "node scripts/serve.mjs",
+    "port": 4175,
+    "status": 200,
+    "result": "PASS",
+    "temporaryServerStopped": true,
+    "existingPreview": "http://127.0.0.1:4173",
+    "existingPreviewEqualToSource": true
+  },
+  "visualInspection": {
+    "tool": "view_image",
+    "result": "PASS",
+    "sourceEquivalentToFinal": true,
+    "files": [
+      "evidence/ticket-04/round-01/home-1440.png",
+      "evidence/ticket-04/round-01/faca-parte-empresas-320.png",
+      "evidence/ticket-04/round-01/quem-somos-320.png",
+      "evidence/ticket-04/round-01/menu-320.png"
+    ],
+    "limitations": "Inspeção focal; aprovação visual do responsável permanece posterior."
+  }
+}

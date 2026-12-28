@@ -1,0 +1,26 @@
+✔ percurso integrado alcança todas as páginas e resolve cada link interno (689.7841ms)
+✔ conteúdo, menu e erros cabem em celular estreito, tablet e desktop (3723.3995ms)
+✔ visitante desktop entende a causa e encontra participação e projeto futuro (905.0934ms)
+✔ seis destinos no cabeçalho e rodapé e links da Home funcionam (581.2857ms)
+✔ visitante móvel usa menu com toque, Escape e seleção; teclado conserva foco (617.35ms)
+✔ acesso direto, histórico e destino desconhecido preservam navegação (276.0884ms)
+✔ servidor publica somente aplicação; documentos e fontes de teste ficam privados (15.8085ms)
+✔ teclado pula ao conteúdo sem alterar a rota e menu atual restaura foco (276.3682ms)
+✔ visitante institucional conhece missão, pilares, acolhimento e parceira (479.0491ms)
+✔ apoiador percorre ações recorrentes, Centro Dia futuro, retorno e saídas preparadas (476.3193ms)
+✔ transparência mostra pendências sem arquivos fictícios; links das quatro páginas resolvem (697.2374ms)
+✔ leitura longa e estado vazio em desktop/celular; menu e retorno por teclado (2315.0211ms)
+✔ landing contínua mantém conteúdo, posição e foco; contato separado (1937.1285ms)
+✔ empresas, voluntários, clube e doadores encontram caminhos completos e honestos (715.2064ms)
+✔ convites da Home e Centro Dia preservam intenção; assunto geral é editável (440.6201ms)
+✔ formulários reais: erro acessível, correção, conclusão, descarte, rede e armazenamento (3058.3553ms)
+✔ participação e erro em desktop/celular: campos, foco e ações legíveis (3042.6691ms)
+✔ barra fixa acompanha rolagem e indica tópico sem alterar URL ou foco (2400.0785ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 24972.4193

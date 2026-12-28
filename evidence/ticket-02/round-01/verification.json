@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-11-01T20:32:43.741Z",
+  "node": "v24.22.1",
+  "browser": "156.0.4314.58",
+  "viewports": [
+    "1440x1000",
+    "390x844"
+  ],
+  "theme": "light",
+  "state": "conteúdo real do ticket 02, fontes prontas, movimento reduzido",
+  "hashes": {
+    "index.html": "beed05c8fb4eb53ce1d4266962e044e5d7cba45ecf1fb88d6cce1902d1ed84df",
+    "src/app.js": "e8c79be5d6dd7d0d6e7d052ef6ea1d88654fa105bef07ae5e3b762cdab2423c2",
+    "src/content.js": "117619ec05249afa35995ee951edee25be52fadb56c08d37797b020d55115ac3",
+    "src/styles.css": "2ab2bd602cc83a664b9f4d36e19ee3564b78014131fc6c687d46ae507f429bcc",
+    "tests/institutional.test.mjs": "2512977d55b259eed3d32514e2f6ef4382c6ae00ae6a1ddfcdd1111cbb8c1c37"
+  }
+}
