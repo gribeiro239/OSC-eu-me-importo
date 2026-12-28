@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-01T00:00:00-03:00",
+  "title": "Design System: EU ME IMPORTO",
+  "extensions": {
+    "shadows": [],
+    "motion": [
+      { "name": "button-color", "value": "0.18s ease-out", "purpose": "Mudança de cor nos links de ação." },
+      { "name": "smooth-scroll", "value": "scroll-behavior: smooth", "purpose": "Rolagem entre seções; desativada para preferência por movimento reduzido." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "650px" },
+      { "name": "navigation", "value": "999px" },
+      { "name": "tablet", "value": "1100px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Link",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "CTA principal para aproximação de empresas parceiras.",
+      "html": "<a class=\"ds-primary\" href=\"#/faca-parte/empresas\">Seja uma empresa parceira</a>",
+      "css": ".ds-primary { display: inline-flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 56px; padding: 17px 22px; border: 0; border-radius: 4px; background: #853f55; color: #fff; font: 600 15px/1.65 'Segoe UI', Arial, sans-serif; text-decoration: none; transition: background-color .18s ease-out; } .ds-primary:hover { background: #6e3044; color: #fff; } .ds-primary:focus-visible { outline: 3px solid #853f55; outline-offset: 5px; }"
+    },
+    {
+      "name": "Mobile Menu Toggle",
+      "kind": "button",
+      "description": "Controle de abertura da navegação em telas menores que 1000px.",
+      "html": "<button class=\"ds-menu\" aria-expanded=\"false\">Menu <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"/></svg></button>",
+      "css": ".ds-menu { display: inline-flex; gap: 12px; align-items: center; min-height: 44px; padding: 10px; border: 1px solid #d7d1cb; border-radius: 4px; background: transparent; color: #303030; font: 14px 'Segoe UI', Arial, sans-serif; } .ds-menu svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.6; } .ds-menu:focus-visible { outline: 3px solid #853f55; outline-offset: 5px; }"
+    },
+    {
+      "name": "Editorial Photo Reservation",
+      "kind": "custom",
+      "description": "Editorial composition reserved for a future authorized photograph.",
+      "html": "<div class=\"ds-editorial\"><strong>Cuidar.<br>Conviver.<br><em>Pertencer.</em></strong><p>Aqui, histórias reais.<small>Espaço reservado para uma fotografia autorizada das nossas ações.</small></p></div>",
+      "css": ".ds-editorial { display: flex; flex-direction: column; justify-content: space-between; min-height: 360px; padding: 28px 32px 25px; border-radius: 120px 120px 4px 4px; background: #f3dde2; color: #303030; } .ds-editorial strong { padding-top: 25px; font: 43px/1.25 Georgia, 'Times New Roman', serif; letter-spacing: -.03em; } .ds-editorial em { color: #853f55; font-weight: 400; } .ds-editorial p { margin: 26px 0 0; padding-top: 20px; border-top: 1px solid #cda7b2; font: 14px/1.5 'Segoe UI', Arial, sans-serif; } .ds-editorial small { display: block; margin-top: 6px; color: #66525a; font-size: 12px; }"
+    }
+  ],
+  "narrative": {
+    "overview": "A prévia expressa uma presença institucional próxima e humana, com assinatura tipográfica provisória e espaço editorial reservado para fotografia autorizada. A Home prioriza o convite a empresas parceiras e mantém visíveis os caminhos para voluntariado e doação. O Centro Dia aparece como projeto futuro, com seu estado explicitado.",
+    "keyCharacteristics": ["Base clara, texto grafite e acentos suaves.", "Tipografia serifada em títulos e sans-serif em leitura corrente.", "Composições arejadas, organizadas por seções e filetes."],
+    "dos": ["Do manter o convite para empresas como ação principal da Home.", "Do preservar contraste e foco visível em links e controles.", "Do manter provisórias a assinatura tipográfica, as cores pendentes e as reservas para fotos autorizadas."],
+    "donts": ["Don't tratar a assinatura tipográfica como logo oficial.", "Don't preencher a reserva editorial com imagens que pareçam comprovar atividades reais.", "Don't apresentar o Centro Dia como serviço em funcionamento."]
+  }
+}

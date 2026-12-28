@@ -1,0 +1,10 @@
+import {createRequire} from 'node:module';import {resolve,dirname} from 'node:path';
+const {chromium}=createRequire(resolve(dirname(process.execPath),'../package.json'))('playwright');
+const b=await chromium.launch({channel:'msedge',headless:true});const p=await b.newPage({viewport:{width:390,height:844}});
+p.on('console',m=>console.log(m.text()));
+await p.goto('http://127.0.0.1:4175/?variant=A');
+console.log('script tags',await p.locator('script').evaluateAll(es=>es.map(e=>e.src)));
+await p.locator('[data-cycle="1"]').click();await p.keyboard.press('ArrowRight');await p.keyboard.press('ArrowRight');await p.reload();
+await p.evaluate(()=>{for(const type of ['click','popstate','hashchange'])window.addEventListener(type,e=>console.log(type,e.target?.outerHTML?.slice(0,80)));const set=Element.prototype.setAttribute;Element.prototype.setAttribute=function(k,v){if(k==='aria-expanded')console.log('set',v,new Error().stack);return set.call(this,k,v);};});
+await p.locator('.menu-toggle').click();console.log(await p.locator('.menu-toggle').evaluate(e=>e.outerHTML));console.log('scripts',await p.locator('script').evaluateAll(es=>es.map(e=>e.src)));console.log('buttons',await p.locator('.menu-toggle').count());
+await p.screenshot({path:'evidence/prototypes/debug-menu.png'});await b.close();
